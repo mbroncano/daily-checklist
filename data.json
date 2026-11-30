@@ -744,7 +744,17 @@
       "dueLabel": "Due Mon Nov 30, 3:30pm",
       "note": "Do page 321 in your math book — Practice and Stretch only — on notebook paper.",
       "status": "open"
+    },
+    {
+      "id": "math-m3t1l2-be-rational",
+      "subject": "Math",
+      "title": "M3T1L2 Assignment: Be Rational!, page 331",
+      "kind": "paper",
+      "due": "2026-12-02",
+      "dueLabel": "Due Wed Dec 2, 3:30pm",
+      "note": "Do page 331 in your math book — Practice and Stretch only — on process paper showing your work.",
+      "status": "open"
     }
   ],
-  "updated": "2026-11-27T05:11:00-06:00"
+  "updated": "2026-11-30T05:10:00-06:00"
 }
