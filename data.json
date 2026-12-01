@@ -501,7 +501,7 @@
     {
       "id": "sci-unit6-forces-inertia-dol",
       "subject": "Science",
-      "title": "Unit 6 – Forces and Inertia DOL",
+      "title": "Unit 6 \u2013 Forces and Inertia DOL",
       "kind": "school",
       "due": "2026-11-13",
       "dueLabel": "Done Mon Nov 9",
@@ -594,8 +594,8 @@
       "title": "Unit 4: Business Letterhead",
       "kind": "laptop",
       "due": "2026-12-01",
-      "dueLabel": "Last chance today — closes Tue Dec 1, 11:00am",
-      "note": "Turn in your letterhead file in Canvas before 11:00am today.",
+      "dueLabel": "Window closed Tue Dec 1, 11:00am \u2014 ask your teacher",
+      "note": "The turn-in window closed at 11:00am today and it still shows as missing. Ask Mr. Orlando if you can still turn it in.",
       "status": "open"
     },
     {
@@ -604,9 +604,9 @@
       "title": "Unit 3: Logos (Canva)",
       "kind": "school",
       "due": "2026-11-02",
-      "dueLabel": "Was due Mon Nov 2 — shows as missing",
-      "note": "This quiz shows as missing. Ask your teacher if you can still take it.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "think-egg-drop-gallery-walk",
@@ -664,7 +664,7 @@
       "title": "Conduction and Convection",
       "kind": "laptop",
       "due": "2026-11-18",
-      "dueLabel": "Was due Wed Nov 18, 11:59pm — still not turned in",
+      "dueLabel": "Was due Wed Nov 18, 11:59pm \u2014 still not turned in",
       "note": "Do the partner activity with the PhET simulation, then turn in your own work in Canvas.",
       "status": "open"
     },
@@ -684,9 +684,9 @@
       "title": "Unit 4: Business Letter",
       "kind": "laptop",
       "due": "2026-12-01",
-      "dueLabel": "Last chance today — closes Tue Dec 1, 3:30pm",
-      "note": "Turn in your letter file in Canvas before 3:30pm today.",
-      "status": "open"
+      "dueLabel": "Turned in Tue Dec 1, 10:36am",
+      "note": "You turned in your letter file in Canvas. Waiting for the grade. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "wc-u6l2-silk-road-2",
@@ -741,7 +741,7 @@
       "title": "M3T1L1 Assignment: All Mixed Up, page 321",
       "kind": "paper",
       "due": "2026-11-30",
-      "dueLabel": "Was due Mon Nov 30, 3:30pm — turn in your paper",
+      "dueLabel": "Was due Mon Nov 30, 3:30pm \u2014 turn in your paper",
       "note": "Turn in your page 321 work on notebook paper.",
       "status": "open"
     },
@@ -752,7 +752,7 @@
       "kind": "paper",
       "due": "2026-12-02",
       "dueLabel": "Due Wed Dec 2, 3:30pm",
-      "note": "Do page 331 in your math book — Practice and Stretch only — on process paper showing your work.",
+      "note": "Do page 331 in your math book \u2014 Practice and Stretch only \u2014 on process paper showing your work.",
       "status": "open"
     },
     {
@@ -768,7 +768,7 @@
     {
       "id": "think-theme-park-project",
       "subject": "Study Skills",
-      "title": "Theme Park Project — Checkpoints 1 and 2",
+      "title": "Theme Park Project \u2014 Checkpoints 1 and 2",
       "kind": "paper",
       "dueLabel": "Homework if not done in class",
       "note": "Draw your theme designs and roller-coaster sketch, then answer the research questions on notebook paper.",
@@ -803,7 +803,57 @@
       "dueLabel": "Due Fri Dec 4, 11:59pm",
       "note": "Ask your teacher when you take this test.",
       "status": "open"
+    },
+    {
+      "id": "wc-u6l3-sun-tzu",
+      "subject": "World Cultures",
+      "title": "U6L3 Classignment: Sun Tzu",
+      "kind": "laptop",
+      "due": "2026-12-01",
+      "dueLabel": "Due Tue Dec 1, 3:30pm",
+      "note": "Open the Goodreads link, pick 10 quotes, and explain how to use them. Due today at 3:30pm.",
+      "status": "open"
+    },
+    {
+      "id": "ela-solo-sucker-lesson-3",
+      "subject": "ELA",
+      "title": "Solo (Sucker Lesson 3)",
+      "kind": "school",
+      "due": "2026-12-02",
+      "dueLabel": "Due Wed Dec 2",
+      "note": "Check with your teacher how this one is done.",
+      "status": "open"
+    },
+    {
+      "id": "ela-a-day-hw-sucker",
+      "subject": "ELA",
+      "title": "A Day ELAR Homework",
+      "kind": "laptop",
+      "due": "2026-12-03",
+      "dueLabel": "Due Thu Dec 3",
+      "note": "Read the rest of Sucker in Amplify, then answer the questions.",
+      "status": "open"
+    },
+    {
+      "id": "ela-noredink-sucker",
+      "subject": "ELA",
+      "title": "NoRedInk (Sucker)",
+      "kind": "laptop",
+      "due": "2026-11-30",
+      "dueLabel": "Was due Mon Nov 30",
+      "note": "Do this one in NoRedInk.",
+      "status": "open"
+    },
+    {
+      "id": "ela-grammar-quiz",
+      "subject": "ELA",
+      "title": "Grammar Quiz",
+      "kind": "school",
+      "due": "2026-12-04",
+      "dueLabel": "Due Fri Dec 4",
+      "note": "Check with your teacher about this quiz.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-01T05:07:00-06:00"
+  "updated": "2026-12-01T14:55:00-06:00"
 }
