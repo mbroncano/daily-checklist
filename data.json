@@ -501,7 +501,7 @@
     {
       "id": "sci-unit6-forces-inertia-dol",
       "subject": "Science",
-      "title": "Unit 6 – Forces and Inertia DOL",
+      "title": "Unit 6 \u2013 Forces and Inertia DOL",
       "kind": "school",
       "due": "2026-11-13",
       "dueLabel": "Done Mon Nov 9",
@@ -594,8 +594,8 @@
       "title": "Unit 4: Business Letterhead",
       "kind": "laptop",
       "due": "2026-12-01",
-      "dueLabel": "Window closed Tue Dec 1, 11:00am — assignment is now locked",
-      "note": "The turn-in window closed at 11:00am today and the assignment is locked. Ask Mr. Orlando if you can still turn it in.",
+      "dueLabel": "Window closed Tue Dec 1, 11:00am \u2014 assignment is now locked",
+      "note": "Locked since Wed Dec 2, 11:00am \u2014 ask your teacher about it.",
       "status": "open"
     },
     {
@@ -625,7 +625,7 @@
       "kind": "school",
       "due": "2026-11-02",
       "dueLabel": "Was due Mon Nov 2",
-      "note": "Ask your teacher if this one still needs anything.",
+      "note": "This one is marked missing now. Ask your teacher what to turn in.",
       "status": "open"
     },
     {
@@ -664,7 +664,7 @@
       "title": "Conduction and Convection",
       "kind": "laptop",
       "due": "2026-11-18",
-      "dueLabel": "Was due Wed Nov 18, 11:59pm — still not turned in",
+      "dueLabel": "Was due Wed Nov 18, 11:59pm \u2014 still not turned in",
       "note": "Do the partner activity with the PhET simulation, then turn in your own work in Canvas.",
       "status": "open"
     },
@@ -741,7 +741,7 @@
       "title": "M3T1L1 Assignment: All Mixed Up, page 321",
       "kind": "paper",
       "due": "2026-11-30",
-      "dueLabel": "Was due Mon Nov 30, 3:30pm — turn in your paper",
+      "dueLabel": "Was due Mon Nov 30, 3:30pm \u2014 turn in your paper",
       "note": "Turn in your page 321 work on notebook paper.",
       "status": "open"
     },
@@ -752,7 +752,7 @@
       "kind": "paper",
       "due": "2026-12-02",
       "dueLabel": "Due Wed Dec 2, 3:30pm",
-      "note": "Do page 331 in your math book — Practice and Stretch only — on process paper showing your work.",
+      "note": "Do page 331 in your math book \u2014 Practice and Stretch only \u2014 on process paper showing your work.",
       "status": "open"
     },
     {
@@ -768,10 +768,10 @@
     {
       "id": "think-theme-park-project",
       "subject": "Study Skills",
-      "title": "Theme Park Project — Checkpoints 1 and 2",
+      "title": "Theme Park Project \u2014 Checkpoints 1 and 2",
       "kind": "paper",
       "dueLabel": "Homework if not done in class",
-      "note": "Draw your theme designs and roller-coaster sketch, then answer the research questions on notebook paper.",
+      "note": "Checkpoints 3 and 4 are new: a handwritten loan letter and a hand-drawn theme park map. Finish them in class if you can.",
       "status": "open"
     },
     {
@@ -808,10 +808,10 @@
       "id": "wc-u6l3-sun-tzu",
       "subject": "World Cultures",
       "title": "U6L3 Classignment: Sun Tzu",
-      "kind": "laptop",
+      "kind": "paper",
       "due": "2026-12-01",
       "dueLabel": "Due Tue Dec 1, 3:30pm",
-      "note": "Pick 10 quotes from the Goodreads link and explain how to use them in school and daily life. Do it in your notebook — there is no turn-in button in Canvas. Due today at 3:30pm.",
+      "note": "Write this one in your notebook. Use the quotes page to pick Sun Tzu quotes that fit school and daily life.",
       "status": "open"
     },
     {
@@ -853,7 +853,17 @@
       "dueLabel": "Due Fri Dec 4",
       "note": "Check with your teacher about this quiz.",
       "status": "open"
+    },
+    {
+      "id": "sci-u9l2-dol",
+      "subject": "Science",
+      "title": "U9L2 DOL",
+      "kind": "laptop",
+      "due": "2026-12-03",
+      "dueLabel": "Due Thu Dec 3, 11:59pm",
+      "note": "Do this one in Canvas.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-02T05:10:00-06:00"
+  "updated": "2026-12-02T15:15:00-06:00"
 }
