@@ -883,7 +883,27 @@
       "dueLabel": "Done Wed Dec 2",
       "note": "You did this one in class. Dad checked.",
       "status": "verified"
+    },
+    {
+      "id": "math-m3t1l3-wright-brothers-flyer",
+      "subject": "Math",
+      "title": "M3T1L3 Assignment: Building a Wright Brothers' Flyer (page 343)",
+      "kind": "paper",
+      "due": "2026-12-04",
+      "dueLabel": "Due Fri Dec 4, 3:30pm",
+      "note": "Do page 343 in your math book — Practice and Stretch only — on process paper showing your work.",
+      "status": "open"
+    },
+    {
+      "id": "sci-u10l1-dol-u9-review",
+      "subject": "Science",
+      "title": "U10L1 DOL + U9 Review",
+      "kind": "laptop",
+      "due": "2026-12-04",
+      "dueLabel": "Done Fri Dec 4",
+      "note": "You did this quiz in Canvas. Dad checked.",
+      "status": "verified"
     }
   ],
-  "updated": "2026-12-04T05:19:58-06:00"
+  "updated": "2026-12-04T15:12:42-06:00"
 }
