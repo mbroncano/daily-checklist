@@ -790,8 +790,8 @@
       "title": "7-U8L2 Part-Temp DOL",
       "kind": "laptop",
       "due": "2026-12-04",
-      "dueLabel": "Due Fri Dec 4, 11:59pm",
-      "note": "Do this quiz in Canvas before Friday night.",
+      "dueLabel": "Was due Fri Dec 4, 11:59pm — marked missing",
+      "note": "This one is marked missing now. Ask your teacher if you can still do it in Canvas.",
       "status": "open"
     },
     {
@@ -800,8 +800,8 @@
       "title": "G7 Cycle 3 Assessment",
       "kind": "school",
       "due": "2026-12-04",
-      "dueLabel": "Due Fri Dec 4, 11:59pm",
-      "note": "Ask your teacher when you take this test.",
+      "dueLabel": "Was due Fri Dec 4, 11:59pm — marked missing",
+      "note": "This one is marked missing now. Ask your teacher when you take this test.",
       "status": "open"
     },
     {
@@ -830,9 +830,9 @@
       "title": "Solo (Sucker Lesson 3)",
       "kind": "school",
       "due": "2026-12-02",
-      "dueLabel": "Was due Wed Dec 2",
-      "note": "Check with your teacher how this one is done.",
-      "status": "open"
+      "dueLabel": "Done Fri Dec 4",
+      "note": "You did this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "ela-a-day-hw-sucker",
@@ -850,9 +850,9 @@
       "title": "NoRedInk (Sucker)",
       "kind": "laptop",
       "due": "2026-11-30",
-      "dueLabel": "Was due Mon Nov 30",
-      "note": "Do this one in NoRedInk.",
-      "status": "open"
+      "dueLabel": "Done Fri Dec 4",
+      "note": "You did this one in NoRedInk. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "ela-grammar-quiz",
@@ -905,5 +905,5 @@
       "status": "verified"
     }
   ],
-  "updated": "2026-12-04T15:12:42-06:00"
+  "updated": "2026-12-05T05:15:00-06:00"
 }
