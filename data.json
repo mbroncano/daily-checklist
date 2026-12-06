@@ -594,9 +594,9 @@
       "title": "Unit 4: Business Letterhead",
       "kind": "laptop",
       "due": "2026-12-01",
-      "dueLabel": "Window closed Tue Dec 1, 11:00am — assignment is now locked",
-      "note": "Locked since Wed Dec 2, 11:00am — ask your teacher about it.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "techapps-u3q8-logos",
@@ -684,8 +684,8 @@
       "title": "Unit 4: Business Letter",
       "kind": "laptop",
       "due": "2026-12-01",
-      "dueLabel": "Turned in Tue Dec 1, 10:36am",
-      "note": "You turned in your letter file in Canvas. Waiting for the grade. Dad checked.",
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
       "status": "verified"
     },
     {
@@ -790,9 +790,9 @@
       "title": "7-U8L2 Part-Temp DOL",
       "kind": "laptop",
       "due": "2026-12-04",
-      "dueLabel": "Was due Fri Dec 4, 11:59pm — marked missing",
-      "note": "This one is marked missing now. Ask your teacher if you can still do it in Canvas.",
-      "status": "open"
+      "dueLabel": "Done Sat Dec 5",
+      "note": "You did this quiz in Canvas. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "sci-g7-cycle3-assessment",
@@ -903,7 +903,27 @@
       "dueLabel": "Done Fri Dec 4",
       "note": "You did this quiz in Canvas. Dad checked.",
       "status": "verified"
+    },
+    {
+      "id": "techapps-business-proposal",
+      "subject": "Tech Apps",
+      "title": "Unit 4: Business Proposal",
+      "kind": "laptop",
+      "due": "2026-12-07",
+      "dueLabel": "Due Mon Dec 7, 3:30pm",
+      "note": "Finish your business plan in Canvas using the template. It needs a table, a figure, and a table of contents.",
+      "status": "open"
+    },
+    {
+      "id": "techapps-business-plan-quiz",
+      "subject": "Tech Apps",
+      "title": "Business Plan Quiz",
+      "kind": "school",
+      "due": "2026-12-08",
+      "dueLabel": "Due Tue Dec 8",
+      "note": "You take this quiz at school.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-05T05:15:00-06:00"
+  "updated": "2026-12-06T05:14:20-06:00"
 }
