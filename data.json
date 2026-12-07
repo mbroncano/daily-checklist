@@ -919,8 +919,8 @@
       "subject": "Tech Apps",
       "title": "Business Plan Quiz",
       "kind": "school",
-      "due": "2026-12-08",
-      "dueLabel": "Due Tue Dec 8",
+      "due": "2026-12-07",
+      "dueLabel": "Due Mon Dec 7, 3:30pm",
       "note": "You take this quiz at school.",
       "status": "open"
     },
@@ -930,10 +930,20 @@
       "title": "Sentences Quiz",
       "kind": "school",
       "due": "2026-12-07",
-      "dueLabel": "Due Mon Dec 7, 11:59pm",
-      "note": "This quiz is open now and due tonight. Check with your teacher if you take it in class or at home.",
+      "dueLabel": "Done Mon Dec 7",
+      "note": "You took this quiz today. Dad checked.",
+      "status": "verified"
+    },
+    {
+      "id": "sci-dol-u10l3",
+      "subject": "Science",
+      "title": "DOL U10L3",
+      "kind": "school",
+      "due": "2026-12-09",
+      "dueLabel": "Due Wed Dec 9",
+      "note": "Check with your teacher if you take this quiz in class or at home.",
       "status": "open"
     }
   ],
-  "updated": "2026-12-07T05:15:00-06:00"
+  "updated": "2026-12-07T15:15:00-06:00"
 }
