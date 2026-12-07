@@ -751,9 +751,9 @@
       "title": "M3T1L2 Assignment: Be Rational!, page 331",
       "kind": "paper",
       "due": "2026-12-02",
-      "dueLabel": "Was due Wed Dec 2, 3:30pm — turn in your paper",
-      "note": "Do page 331 in your math book — Practice and Stretch only — on process paper showing your work.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "math-dol-m3t1l2-quotients",
@@ -923,7 +923,17 @@
       "dueLabel": "Due Tue Dec 8",
       "note": "You take this quiz at school.",
       "status": "open"
+    },
+    {
+      "id": "ela-sentences-quiz",
+      "subject": "ELA",
+      "title": "Sentences Quiz",
+      "kind": "school",
+      "due": "2026-12-07",
+      "dueLabel": "Due Mon Dec 7, 11:59pm",
+      "note": "This quiz is open now and due tonight. Check with your teacher if you take it in class or at home.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-06T05:14:20-06:00"
+  "updated": "2026-12-07T05:15:00-06:00"
 }
