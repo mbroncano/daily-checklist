@@ -825,6 +825,16 @@
       "status": "open"
     },
     {
+      "id": "wc-u6l4-pitch",
+      "subject": "World Cultures",
+      "title": "U6L4 Homework: Pitch",
+      "kind": "laptop",
+      "due": "2026-12-11",
+      "dueLabel": "Due Fri Dec 11, 11:59pm",
+      "note": "Film yourself pitching your business and answering the 10 questions, then upload the video in Canvas.",
+      "status": "open"
+    },
+    {
       "id": "ela-solo-sucker-lesson-3",
       "subject": "ELA",
       "title": "Solo (Sucker Lesson 3)",
@@ -910,8 +920,8 @@
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
       "due": "2026-12-07",
-      "dueLabel": "Due Mon Dec 7, 3:30pm",
-      "note": "Finish your business plan in Canvas using the template. It needs a table, a figure, and a table of contents.",
+      "dueLabel": "Was due Mon Dec 7, 3:30pm — now locked, ask your teacher if you can still turn it in",
+      "note": "This one is locked now. Ask your teacher if you can still turn it in.",
       "status": "open"
     },
     {
@@ -919,8 +929,8 @@
       "subject": "Tech Apps",
       "title": "Business Plan Quiz",
       "kind": "school",
-      "due": "2026-12-07",
-      "dueLabel": "Due Mon Dec 7, 3:30pm",
+      "due": "2026-12-08",
+      "dueLabel": "Due Tue Dec 8",
       "note": "You take this quiz at school.",
       "status": "open"
     },
@@ -945,5 +955,5 @@
       "status": "open"
     }
   ],
-  "updated": "2026-12-07T15:15:00-06:00"
+  "updated": "2026-12-08T05:10:00-06:00"
 }
