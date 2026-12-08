@@ -920,8 +920,8 @@
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
       "due": "2026-12-07",
-      "dueLabel": "Was due Mon Dec 7, 3:30pm — now locked, ask your teacher if you can still turn it in",
-      "note": "This one is locked now. Ask your teacher if you can still turn it in.",
+      "dueLabel": "Was due Mon Dec 7, 3:30pm — still open until Fri Dec 11, 3:30pm",
+      "note": "You can still turn this in until Friday 3:30pm. Upload your file in Canvas.",
       "status": "open"
     },
     {
@@ -953,7 +953,67 @@
       "dueLabel": "Due Wed Dec 9",
       "note": "Check with your teacher if you take this quiz in class or at home.",
       "status": "open"
+    },
+    {
+      "id": "math-dol-m3t1l3",
+      "subject": "Math",
+      "title": "DOL M3T1L3: Simplifying Expressions to Solve Problems",
+      "kind": "school",
+      "due": "2026-12-08",
+      "dueLabel": "Done Tue Dec 8",
+      "note": "You took this quiz today. Dad checked.",
+      "status": "verified"
+    },
+    {
+      "id": "math-m3t1l4-properties-schmoperties",
+      "subject": "Math",
+      "title": "M3T1L4 Assignment: Properties Schmoperties (page 353)",
+      "kind": "paper",
+      "due": "2026-12-10",
+      "dueLabel": "Due Thu Dec 10, 3:30pm",
+      "note": "Do page 353 in your math book on process paper showing your work.",
+      "status": "open"
+    },
+    {
+      "id": "mathia-mod3-unit1",
+      "subject": "Math",
+      "title": "MATHia Mod 3 Unit 1: Operating with Rational Numbers",
+      "kind": "laptop",
+      "due": "2026-12-11",
+      "dueLabel": "Due Fri Dec 11, 11:59pm",
+      "note": "Work on this inside MATHia. There are 9 parts. Tap the circle when you finish.",
+      "status": "open"
+    },
+    {
+      "id": "study-island-rational-numbers",
+      "subject": "Math",
+      "title": "Study Island: Operations with Rational Numbers",
+      "kind": "laptop",
+      "due": "2026-12-11",
+      "dueLabel": "Due Fri Dec 11",
+      "note": "Do this one in Study Island. Tap the circle when you finish.",
+      "status": "open"
+    },
+    {
+      "id": "ela-noredink-eggs",
+      "subject": "ELA",
+      "title": "NoRedInk (Eggs)",
+      "kind": "laptop",
+      "due": "2026-12-08",
+      "dueLabel": "Due Tue Dec 8",
+      "note": "Do this one in NoRedInk. Tap the circle when you finish.",
+      "status": "open"
+    },
+    {
+      "id": "ela-solo-raisin-lesson-1",
+      "subject": "ELA",
+      "title": "Solo (Raisin Lesson 1)",
+      "kind": "laptop",
+      "due": "2026-12-08",
+      "dueLabel": "Due Tue Dec 8",
+      "note": "Read this one in Amplify. Tap the circle when you finish.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-08T05:10:00-06:00"
+  "updated": "2026-12-08T15:13:00-06:00"
 }
