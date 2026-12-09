@@ -501,7 +501,7 @@
     {
       "id": "sci-unit6-forces-inertia-dol",
       "subject": "Science",
-      "title": "Unit 6 – Forces and Inertia DOL",
+      "title": "Unit 6 \u2013 Forces and Inertia DOL",
       "kind": "school",
       "due": "2026-11-13",
       "dueLabel": "Done Mon Nov 9",
@@ -664,7 +664,7 @@
       "title": "Conduction and Convection",
       "kind": "laptop",
       "due": "2026-11-18",
-      "dueLabel": "Was due Wed Nov 18, 11:59pm — still not turned in",
+      "dueLabel": "Was due Wed Nov 18, 11:59pm \u2014 still not turned in",
       "note": "Do the partner activity with the PhET simulation, then turn in your own work in Canvas.",
       "status": "open"
     },
@@ -741,7 +741,7 @@
       "title": "M3T1L1 Assignment: All Mixed Up, page 321",
       "kind": "paper",
       "due": "2026-11-30",
-      "dueLabel": "Was due Mon Nov 30, 3:30pm — turn in your paper",
+      "dueLabel": "Was due Mon Nov 30, 3:30pm \u2014 turn in your paper",
       "note": "Turn in your page 321 work on notebook paper.",
       "status": "open"
     },
@@ -768,7 +768,7 @@
     {
       "id": "think-theme-park-project",
       "subject": "Study Skills",
-      "title": "Theme Park Project — Checkpoints 1 and 2",
+      "title": "Theme Park Project \u2014 Checkpoints 1 and 2",
       "kind": "paper",
       "dueLabel": "Homework if not done in class",
       "note": "Checkpoints 3 and 4 are new: a handwritten loan letter and a hand-drawn theme park map. Finish them in class if you can.",
@@ -800,7 +800,7 @@
       "title": "G7 Cycle 3 Assessment",
       "kind": "school",
       "due": "2026-12-04",
-      "dueLabel": "Was due Fri Dec 4, 11:59pm — marked missing",
+      "dueLabel": "Was due Fri Dec 4, 11:59pm \u2014 marked missing",
       "note": "This one is marked missing now. Ask your teacher when you take this test.",
       "status": "open"
     },
@@ -820,7 +820,7 @@
       "title": "U6L4 Classignment: Railroad Project",
       "kind": "laptop",
       "due": "2026-12-03",
-      "dueLabel": "Was due Thu Dec 3, 3:30pm — marked missing, turn it in now",
+      "dueLabel": "Was due Thu Dec 3, 3:30pm \u2014 marked missing, turn it in now",
       "note": "Your teacher marked this one missing. Finish your slideshow in Canvas and turn it in today.",
       "status": "open"
     },
@@ -870,9 +870,9 @@
       "title": "Grammar Quiz",
       "kind": "school",
       "due": "2026-12-04",
-      "dueLabel": "Due Fri Dec 4",
-      "note": "Check with your teacher about this quiz.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "sci-u9l2-dol",
@@ -901,7 +901,7 @@
       "kind": "paper",
       "due": "2026-12-04",
       "dueLabel": "Due Fri Dec 4, 3:30pm",
-      "note": "Do page 343 in your math book — Practice and Stretch only — on process paper showing your work.",
+      "note": "Do page 343 in your math book \u2014 Practice and Stretch only \u2014 on process paper showing your work.",
       "status": "open"
     },
     {
@@ -920,7 +920,7 @@
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
       "due": "2026-12-07",
-      "dueLabel": "Was due Mon Dec 7, 3:30pm — still open until Fri Dec 11, 3:30pm",
+      "dueLabel": "Was due Mon Dec 7, 3:30pm \u2014 still open until Fri Dec 11, 3:30pm",
       "note": "You can still turn this in until Friday 3:30pm. Upload your file in Canvas.",
       "status": "open"
     },
@@ -950,7 +950,7 @@
       "title": "DOL U10L3",
       "kind": "school",
       "due": "2026-12-09",
-      "dueLabel": "Due Wed Dec 9",
+      "dueLabel": "Due Wed Dec 9, 11:59pm",
       "note": "Check with your teacher if you take this quiz in class or at home.",
       "status": "open"
     },
@@ -998,22 +998,22 @@
       "id": "ela-noredink-eggs",
       "subject": "ELA",
       "title": "NoRedInk (Eggs)",
-      "kind": "laptop",
+      "kind": "school",
       "due": "2026-12-08",
-      "dueLabel": "Due Tue Dec 8",
-      "note": "Do this one in NoRedInk. Tap the circle when you finish.",
+      "dueLabel": "Was due Tue Dec 8 \u2014 ask your teacher",
+      "note": "No assignment shows in NoRedInk. Ask your teacher about this one.",
       "status": "open"
     },
     {
       "id": "ela-solo-raisin-lesson-1",
       "subject": "ELA",
       "title": "Solo (Raisin Lesson 1)",
-      "kind": "laptop",
-      "due": "2026-12-08",
-      "dueLabel": "Due Tue Dec 8",
-      "note": "Read this one in Amplify. Tap the circle when you finish.",
+      "kind": "school",
+      "due": "2026-12-09",
+      "dueLabel": "Due Wed Dec 9 \u2014 ask your teacher",
+      "note": "This one isn't showing in Amplify yet. Ask your teacher where to find it.",
       "status": "open"
     }
   ],
-  "updated": "2026-12-08T15:13:00-06:00"
+  "updated": "2026-12-09T05:07:00-06:00"
 }
