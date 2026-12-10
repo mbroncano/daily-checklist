@@ -1,609 +1,11 @@
 {
   "items": [
     {
-      "dueLabel": "Done Fri Oct 9",
-      "id": "mathia-m1t3l1-4",
-      "kind": "laptop",
-      "note": "You finished all 4 parts in MATHia. Dad checked.",
-      "status": "verified",
-      "subject": "Math",
-      "title": "MATHia M1T3L1-4"
-    },
-    {
-      "dueLabel": "Done Oct 3",
-      "id": "mathia-interactive-skills",
-      "kind": "laptop",
-      "note": "All 3 sets finished in MATHia. Dad checked.",
-      "status": "verified",
-      "subject": "Math",
-      "title": "Interactive Skills Practice: Proportional Relationships"
-    },
-    {
-      "due": "2026-10-14",
-      "dueLabel": "Done Wed Oct 14",
-      "id": "ela-solo-lesson-8",
-      "kind": "laptop",
-      "note": "You read it in Amplify. Dad checked.",
-      "status": "verified",
-      "subject": "ELA",
-      "title": "Solo, Lesson 8: A Search in Passing"
-    },
-    {
-      "dueLabel": "Done Thu Oct 15, 9:42pm",
-      "id": "ela-a-day-discussion",
-      "kind": "laptop",
-      "note": "You posted it in Canvas. Dad checked.",
-      "status": "verified",
-      "subject": "ELA",
-      "title": "A Day Discussion (A Search in Passing)"
-    },
-    {
-      "dueLabel": "Done Fri Oct 16",
-      "id": "math-mathstream-m2t1l1",
-      "kind": "laptop",
-      "note": "Both videos done in MATHia. Dad checked.",
-      "status": "verified",
-      "subject": "Math",
-      "title": "M2T1L1: MATHstream Interactive Videos"
-    },
-    {
-      "due": "2026-10-13",
-      "dueLabel": "Graded",
-      "id": "math-fish-inches",
-      "kind": "paper",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified",
-      "subject": "Math",
-      "title": "Fish-Inches, pages 141-142"
-    },
-    {
-      "due": "2026-10-12",
-      "dueLabel": "Done",
-      "id": "wc-timeline",
-      "kind": "school",
-      "note": "You turned in your paper project. Dad checked.",
-      "status": "verified",
-      "subject": "World Cultures",
-      "title": "U3L4 Timeline Project"
-    },
-    {
-      "dueLabel": "Done",
-      "id": "math-dol-m1t2l3",
-      "kind": "school",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified",
-      "subject": "Math",
-      "title": "DOL M1T2L3"
-    },
-    {
-      "due": "2026-10-15",
-      "dueLabel": "Graded",
-      "id": "studyskills-pov-egg",
-      "kind": "school",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified",
-      "subject": "Study Skills",
-      "title": "POV Egg Writing"
-    },
-    {
-      "dueLabel": "Done Fri Oct 16",
-      "id": "techapps-pop-art",
-      "kind": "laptop",
-      "note": "You finished it in class. Great job.",
-      "status": "verified",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Pop Art"
-    },
-    {
-      "due": "2026-10-28",
-      "dueLabel": "Turned in late Fri Oct 30",
-      "id": "sci-calculating-speed",
-      "kind": "laptop",
-      "note": "You turned this in late Oct 30. Dad checked.",
-      "status": "verified",
-      "subject": "Science",
-      "title": "7-U4L2 Calculating Speed"
-    },
-    {
-      "due": "2026-10-19",
-      "dueLabel": "Due Mon Oct 19, 11:59pm",
-      "id": "sci-additional-notes",
-      "kind": "laptop",
-      "note": "You turned this in this morning, Sat Oct 24. Dad checked.",
-      "status": "verified",
-      "subject": "Science",
-      "title": "Cycle 1 Additional Notes HW"
-    },
-    {
-      "dueLabel": "Done Thu Oct 15",
-      "id": "math-m1t3-assessment",
-      "kind": "school",
-      "note": "You took this quiz in class today.",
-      "status": "verified",
-      "subject": "Math",
-      "title": "M1 Topic 3 Assessment"
-    },
-    {
-      "dueLabel": "Submitted Wed Oct 14, 7:21pm",
-      "id": "techapps-discount-tire-ad",
-      "kind": "laptop",
-      "note": "You turned this in. Still waiting for the grade.",
-      "status": "verified",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Discount_Tire_Ad"
-    },
-    {
-      "dueLabel": "Done Wed Oct 14",
-      "id": "ela-adjectives-quiz",
-      "kind": "laptop",
-      "note": "Done.",
-      "status": "verified",
-      "subject": "ELA",
-      "title": "Adjectives Quiz"
-    },
-    {
-      "dueLabel": "Done",
-      "id": "techapps-scale-drawing",
-      "kind": "laptop",
-      "note": "Done.",
-      "status": "verified",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Scale Drawing"
-    },
-    {
-      "dueLabel": "Submitted late, Wed Oct 14",
-      "id": "techapps-drawing",
-      "kind": "laptop",
-      "note": "Turned in.",
-      "status": "verified",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Drawing"
-    },
-    {
-      "dueLabel": "Submitted Fri Oct 16",
-      "id": "techapps-halloween-graphic",
-      "kind": "laptop",
-      "note": "You turned in your Canva picture. Dad checked.",
-      "status": "verified",
-      "subject": "Tech Apps",
-      "title": "Halloween / Day of the Dead / Diwali Graphic"
-    },
-    {
-      "due": "2026-10-20",
-      "dueLabel": "Done Tue Oct 20",
-      "id": "ela-solo-lesson-9",
-      "kind": "laptop",
-      "note": "You read it in Amplify. Dad checked.",
-      "status": "verified",
-      "subject": "ELA",
-      "title": "Solo, Lesson 9: Fate"
-    },
-    {
-      "due": "2026-10-19",
-      "dueLabel": "Done",
-      "id": "ela-noredink-ch7-8",
-      "kind": "laptop",
-      "note": "Done. Dad checked.",
-      "status": "verified",
-      "subject": "ELA",
-      "title": "NoRedInk (Ch. 7-8)"
-    },
-    {
-      "due": "2026-10-22",
-      "dueLabel": "Due Thu Oct 22, before class",
-      "id": "ela-a-day-hw",
-      "kind": "laptop",
-      "note": "You posted your discussion in Canvas this morning. Dad checked.",
-      "status": "verified",
-      "subject": "ELA",
-      "title": "A Day ELAR HW"
-    },
-    {
-      "id": "ela-rsg-ch1-9",
-      "subject": "ELA",
-      "title": "RSG Ch. 1-9",
-      "kind": "laptop",
-      "due": "2026-10-20",
-      "dueLabel": "Done Tue Oct 20",
-      "note": "Done. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-photography",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Photography",
-      "kind": "laptop",
-      "due": "2026-10-20",
-      "dueLabel": "Done Tue Oct 20",
-      "note": "Done in class. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-portraits",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Portraits",
-      "kind": "laptop",
-      "due": "2026-10-20",
-      "dueLabel": "Done Tue Oct 20",
-      "note": "Done in class. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-cameras",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Cameras",
-      "kind": "laptop",
-      "due": "2026-10-22",
-      "dueLabel": "Done Thu Oct 22",
-      "note": "Done in Canvas. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-u4l3-velocity",
-      "subject": "Science",
-      "title": "7-U4L3 Velocity",
-      "kind": "laptop",
-      "due": "2026-10-28",
-      "dueLabel": "Turned in late Fri Oct 30",
-      "note": "You turned this in late Oct 30. Waiting for the grade. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-markups-p183",
-      "subject": "Math",
-      "title": "Markups and Markdowns, page 183",
-      "kind": "paper",
-      "due": "2026-10-23",
-      "dueLabel": "Graded Fri Oct 24",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "wc-u4l3-wanted",
-      "subject": "World Cultures",
-      "title": "U4L3 Wanted Poster",
-      "kind": "laptop",
-      "due": "2026-10-22",
-      "dueLabel": "Submitted Thu Oct 22",
-      "note": "You uploaded your poster in Canvas. Waiting for the grade.",
-      "status": "verified"
-    },
-    {
-      "id": "wc-unit4-project-day-two",
-      "subject": "World Cultures",
-      "title": "Unit 4 Project: Day Two",
-      "kind": "laptop",
-      "due": "2026-10-24",
-      "dueLabel": "Due Sat Oct 24",
-      "note": "You turned this in this morning, Sat Oct 24. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-dol-m2t1l1",
-      "subject": "Math",
-      "title": "DOL M2T1L1: Introducing Proportions",
-      "kind": "school",
-      "due": "2026-10-23",
-      "dueLabel": "Done Fri Oct 23",
-      "note": "You took this quiz in class. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "ela-adverbs-quiz",
-      "subject": "ELA",
-      "title": "Adverbs Quiz",
-      "kind": "school",
-      "due": "2026-10-28",
-      "dueLabel": "Done Wed Oct 28",
-      "note": "You took this quiz in Canvas today. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-imagination",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Imagination",
-      "kind": "laptop",
-      "due": "2026-10-26",
-      "dueLabel": "Done",
-      "note": "You finished this one in Canvas. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "wc-unit4-project-day-three",
-      "subject": "World Cultures",
-      "title": "Unit 4 Project: Day Three",
-      "kind": "laptop",
-      "due": "2026-10-28",
-      "dueLabel": "Submitted Tue Oct 27",
-      "note": "You turned this in Tue Oct 27. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "studyskills-billboard",
-      "subject": "Study Skills",
-      "title": "25 Word Billboard (Egg Contraption)",
-      "kind": "school",
-      "due": "2026-10-23",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-pop-quiz-u4l5",
-      "subject": "Science",
-      "title": "Pop Quiz U4L5: Constant Speed",
-      "kind": "school",
-      "due": "2026-10-29",
-      "dueLabel": "Due Thu Oct 29, 11:59pm",
-      "note": "You took this quiz in Canvas. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-u4l5-dol",
-      "subject": "Science",
-      "title": "7-U4L5 DOL: Constant Speed",
-      "kind": "laptop",
-      "due": "2026-10-28",
-      "dueLabel": "Turned in late Fri Oct 30",
-      "note": "You turned this in late Oct 30. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "wc-unit4-project-day-four",
-      "subject": "World Cultures",
-      "title": "Unit 4 Project: Day Four",
-      "kind": "laptop",
-      "due": "2026-10-30",
-      "dueLabel": "Turned in Fri Oct 30",
-      "note": "You turned this in Fri Oct 30. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-logo-design",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Logo Design",
-      "kind": "laptop",
-      "due": "2026-10-30",
-      "dueLabel": "Due Fri Oct 30, 3:30pm",
-      "note": "You turned this in Wed Oct 28. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "ela-noredink-rice-harvest",
-      "subject": "ELA",
-      "title": "NoRedInk Analysis (The Rice Harvest)",
-      "kind": "laptop",
-      "due": "2026-10-30",
-      "dueLabel": "Turned in late, waiting for grade",
-      "note": "You turned this in late. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-dol-m2t1l2",
-      "subject": "Math",
-      "title": "DOL M2T1L2: Perks of Work",
-      "kind": "school",
-      "due": "2026-10-29",
-      "dueLabel": "Due Thu Oct 29, 3:30pm",
-      "note": "You turned this in today. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-pop-quiz-u4l6",
-      "subject": "Science",
-      "title": "Pop Quiz U4L6",
-      "kind": "school",
-      "due": "2026-10-30",
-      "dueLabel": "Done Fri Oct 30",
-      "note": "You took this quiz in Canvas. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-u4l6-dol",
-      "subject": "Science",
-      "title": "7-U4L6 DOL",
-      "kind": "laptop",
-      "due": "2026-10-30",
-      "dueLabel": "Done Fri Oct 30",
-      "note": "You took this quiz in Canvas. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-m2t1l3-no-taxation",
-      "subject": "Math",
-      "title": "M2T1L3: No Taxation Without Calculation, page 215",
-      "kind": "paper",
-      "due": "2026-11-04",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "wc-unit4-project-day-five",
-      "subject": "World Cultures",
-      "title": "Unit 4 Project: Day Five",
-      "kind": "laptop",
-      "due": "2026-11-03",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-unit4-mid-cycle-2",
-      "subject": "Science",
-      "title": "7-Unit 4 Mid Cycle 2",
-      "kind": "laptop",
-      "due": "2026-11-06",
-      "dueLabel": "Done Wed Nov 4",
-      "note": "You took this quiz on Nov 4. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "wc-u5l4-partition",
-      "subject": "World Cultures",
-      "title": "U5L4 Classignment: Partition",
-      "kind": "laptop",
-      "due": "2026-11-03",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-dol-m2t1l3",
-      "subject": "Math",
-      "title": "DOL M2T1L3",
-      "kind": "school",
-      "due": "2026-11-04",
-      "dueLabel": "Done Wed Nov 4",
-      "note": "You did this one in class today. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-dol-m2t1l4",
-      "subject": "Math",
-      "title": "DOL M2T1L4: Percent Increase and Percent Decrease",
-      "kind": "school",
-      "due": "2026-11-10",
-      "dueLabel": "Done Wed Nov 11",
-      "note": "You took this quiz last night. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-m2t1l4-more-ups-and-downs",
-      "subject": "Math",
-      "title": "M2T1L4: More Ups and Downs, page 229",
-      "kind": "paper",
-      "due": "2026-11-09",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "mathia-m2-unit-1",
-      "subject": "Math",
-      "title": "MATHia M2 Unit 1",
-      "kind": "laptop",
-      "due": "2026-11-09",
-      "dueLabel": "Done Wed Nov 11",
-      "note": "You finished all 10 parts in MATHia. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-u5l2-3-distance-time-graphs",
-      "subject": "Science",
-      "title": "7-U5L2-3 Distance Time Graphs",
-      "kind": "school",
-      "due": "2026-11-11",
-      "dueLabel": "Done Wed Nov 11",
-      "note": "You took this quiz today and got it done. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-unit6-forces-inertia-dol",
-      "subject": "Science",
-      "title": "Unit 6 – Forces and Inertia DOL",
-      "kind": "school",
-      "due": "2026-11-13",
-      "dueLabel": "Done Mon Nov 9",
-      "note": "You took this quiz in class today. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-word-quiz-1",
-      "subject": "Tech Apps",
-      "title": "MS Word Quiz #1",
-      "kind": "school",
-      "due": "2026-11-12",
-      "dueLabel": "Done Thu Nov 12",
-      "note": "You took this quiz today. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-word-scavenger-hunt",
-      "subject": "Tech Apps",
-      "title": "MS Word Scavenger Hunt (Squad)",
-      "kind": "school",
-      "due": "2026-11-12",
-      "dueLabel": "Done Tue Nov 10",
-      "note": "You did this quiz on the lab computer. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-scrs-m2t1l2-l4",
-      "subject": "Math",
-      "title": "SCRs M2T1L2-L4",
-      "kind": "school",
-      "due": "2026-11-05",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "think-six-types-bridge-exam",
-      "subject": "THINK",
-      "title": "Six Types: Bridge Exam",
-      "kind": "school",
-      "due": "2026-11-12",
-      "dueLabel": "Graded",
-      "note": "You took this test. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-checkin-pop-quiz-u6-u8",
-      "subject": "Science",
-      "title": "Check-in Pop Quiz 7-U6-U8",
-      "kind": "school",
-      "due": "2026-11-11",
-      "dueLabel": "Done Wed Nov 11",
-      "note": "You took this quiz today. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-eoc-cycle-2",
-      "subject": "Science",
-      "title": "EOC- 7-Cycle 2-End-Cycle",
-      "kind": "school",
-      "due": "2026-11-17",
-      "dueLabel": "Done Wed Nov 11",
-      "note": "You took this quiz. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "ela-noredink-sweeping",
-      "subject": "ELA",
-      "title": "NoRedInk (Sweeping)",
-      "kind": "laptop",
-      "due": "2026-11-09",
-      "dueLabel": "Graded",
-      "note": "Done. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "ela-clauses-quiz",
-      "subject": "ELA",
-      "title": "Clauses Quiz",
-      "kind": "school",
-      "due": "2026-11-12",
-      "dueLabel": "Done Thu Nov 12",
-      "note": "You took this quiz today. Dad checked.",
-      "status": "verified"
-    },
-    {
       "id": "techapps-business-letterhead",
       "subject": "Tech Apps",
       "title": "Unit 4: Business Letterhead",
       "kind": "laptop",
       "due": "2026-12-01",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-u3q8-logos",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Logos (Canva)",
-      "kind": "school",
-      "due": "2026-11-02",
       "dueLabel": "Graded",
       "note": "Your teacher graded this one. Dad checked.",
       "status": "verified"
@@ -629,42 +31,12 @@
       "status": "open"
     },
     {
-      "id": "wc-u6l1-restaurant",
-      "subject": "World Cultures",
-      "title": "U6L1 Classignment: Restaurant",
-      "kind": "laptop",
-      "due": "2026-11-16",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "math-m2t1-assessment",
-      "subject": "Math",
-      "title": "Module 2 Topic 1 Assessment: Proportional Relationships",
-      "kind": "school",
-      "due": "2026-11-17",
-      "dueLabel": "Done Tue Nov 17, in class",
-      "note": "You took this test on paper in class today. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "sci-convection-conduction",
-      "subject": "Science",
-      "title": "Convection and Conduction",
-      "kind": "laptop",
-      "due": "2026-11-17",
-      "dueLabel": "Done Tue Nov 17",
-      "note": "You turned this in today in Canvas. Dad checked.",
-      "status": "verified"
-    },
-    {
       "id": "sci-conduction-convection",
       "subject": "Science",
       "title": "Conduction and Convection",
       "kind": "laptop",
       "due": "2026-11-18",
-      "dueLabel": "Was due Wed Nov 18, 11:59pm — still not turned in",
+      "dueLabel": "Was due Wed Nov 18, 11:59pm \u2014 still not turned in",
       "note": "Do the partner activity with the PhET simulation, then turn in your own work in Canvas.",
       "status": "open"
     },
@@ -699,49 +71,12 @@
       "status": "verified"
     },
     {
-      "id": "wc-u5l6-vietnam",
-      "subject": "World Cultures",
-      "title": "U5L6 Vietnam",
-      "kind": "laptop",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-word-quiz-2",
-      "subject": "Tech Apps",
-      "title": "MS Word Quiz #2",
-      "kind": "school",
-      "dueLabel": "Graded",
-      "note": "You took this quiz. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "techapps-graphic-design-test",
-      "subject": "Tech Apps",
-      "title": "Unit 3: Graphic Design Test",
-      "kind": "school",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
-      "id": "wc-u5l5-gandhi",
-      "subject": "World Cultures",
-      "title": "U5L5 Gandhi Classwork",
-      "kind": "laptop",
-      "due": "2026-11-13",
-      "dueLabel": "Graded",
-      "note": "Your teacher graded this one. Dad checked.",
-      "status": "verified"
-    },
-    {
       "id": "math-m3t1l1-all-mixed-up",
       "subject": "Math",
       "title": "M3T1L1 Assignment: All Mixed Up, page 321",
       "kind": "paper",
       "due": "2026-11-30",
-      "dueLabel": "Was due Mon Nov 30, 3:30pm — turn in your paper",
+      "dueLabel": "Was due Mon Nov 30, 3:30pm \u2014 turn in your paper",
       "note": "Turn in your page 321 work on notebook paper.",
       "status": "open"
     },
@@ -768,7 +103,7 @@
     {
       "id": "think-theme-park-project",
       "subject": "Study Skills",
-      "title": "Theme Park Project — Checkpoints 1 and 2",
+      "title": "Theme Park Project \u2014 Checkpoints 1 and 2",
       "kind": "paper",
       "dueLabel": "Homework if not done in class",
       "note": "Checkpoints 3 and 4 are new: a handwritten loan letter and a hand-drawn theme park map. Finish them in class if you can.",
@@ -800,7 +135,7 @@
       "title": "G7 Cycle 3 Assessment",
       "kind": "school",
       "due": "2026-12-04",
-      "dueLabel": "Was due Fri Dec 4, 11:59pm — marked missing",
+      "dueLabel": "Was due Fri Dec 4, 11:59pm \u2014 marked missing",
       "note": "This one is marked missing now. Ask your teacher when you take this test.",
       "status": "open"
     },
@@ -820,7 +155,7 @@
       "title": "U6L4 Classignment: Railroad Project",
       "kind": "laptop",
       "due": "2026-12-03",
-      "dueLabel": "Was due Thu Dec 3, 3:30pm — marked missing, turn it in now",
+      "dueLabel": "Was due Thu Dec 3, 3:30pm \u2014 marked missing, turn it in now",
       "note": "Your teacher marked this one missing. Finish your slideshow in Canvas and turn it in today.",
       "status": "open"
     },
@@ -901,7 +236,7 @@
       "kind": "paper",
       "due": "2026-12-04",
       "dueLabel": "Due Fri Dec 4, 3:30pm",
-      "note": "Do page 343 in your math book — Practice and Stretch only — on process paper showing your work.",
+      "note": "Do page 343 in your math book \u2014 Practice and Stretch only \u2014 on process paper showing your work.",
       "status": "open"
     },
     {
@@ -920,7 +255,7 @@
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
       "due": "2026-12-07",
-      "dueLabel": "Was due Mon Dec 7, 3:30pm — still open until Fri Dec 11, 3:30pm",
+      "dueLabel": "Was due Mon Dec 7, 3:30pm \u2014 still open until Fri Dec 11, 3:30pm",
       "note": "You can still turn this in until Friday 3:30pm. Upload your file in Canvas.",
       "status": "open"
     },
@@ -1000,7 +335,7 @@
       "title": "NoRedInk (Eggs)",
       "kind": "school",
       "due": "2026-12-08",
-      "dueLabel": "Was due Tue Dec 8 — ask your teacher",
+      "dueLabel": "Was due Tue Dec 8 \u2014 ask your teacher",
       "note": "No assignment shows in NoRedInk. Ask your teacher about this one.",
       "status": "open"
     },
@@ -1010,7 +345,7 @@
       "title": "Solo (Raisin Lesson 1)",
       "kind": "school",
       "due": "2026-12-09",
-      "dueLabel": "Due Wed Dec 9 — ask your teacher",
+      "dueLabel": "Due Wed Dec 9 \u2014 ask your teacher",
       "note": "This one isn't showing in Amplify yet. Ask your teacher where to find it.",
       "status": "open"
     },
@@ -1035,5 +370,5 @@
       "status": "verified"
     }
   ],
-  "updated": "2026-12-09T15:03:00-06:00"
+  "updated": "2026-12-09T18:16:00-06:00"
 }
