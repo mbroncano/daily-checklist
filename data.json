@@ -356,7 +356,7 @@
       "kind": "laptop",
       "due": "2026-12-11",
       "dueLabel": "Due Fri Dec 11",
-      "note": "Read the Solo in Amplify. The extra credit is in class on Friday.",
+      "note": "Read Solo Lesson 2 in Amplify (skip slide 2). The extra credit poem is recited in class on Friday.",
       "status": "open"
     },
     {
@@ -368,7 +368,56 @@
       "dueLabel": "Done Wed Dec 9",
       "note": "You took this quiz today. Dad checked.",
       "status": "verified"
+    },
+    {
+      "id": "sci-6-eoc3",
+      "subject": "Science",
+      "title": "6-EOC3",
+      "kind": "laptop",
+      "due": "2026-12-11",
+      "dueLabel": "Done Thu Dec 10",
+      "note": "You turned this in today in Canvas. Dad checked.",
+      "status": "verified"
+    },
+    {
+      "id": "sci-digital-journal-slide-deck",
+      "subject": "Science",
+      "title": "Digital Journal Slide Deck",
+      "kind": "laptop",
+      "due": "2026-12-11",
+      "dueLabel": "Due Fri Dec 11, 11:59pm",
+      "note": "Turn in your slide deck in Canvas — upload the file or paste the link.",
+      "status": "open"
+    },
+    {
+      "id": "sci-7-u10l3-assessment",
+      "subject": "Science",
+      "title": "7-U10L3 Assessment",
+      "kind": "school",
+      "due": "2026-12-11",
+      "dueLabel": "Due Fri Dec 11",
+      "note": "This one is at school. Ask your teacher if you are not sure.",
+      "status": "open"
+    },
+    {
+      "id": "wc-u6l7-songbun",
+      "subject": "World Cultures",
+      "title": "U6L7 Classignment: Songbun",
+      "kind": "school",
+      "due": "2026-12-11",
+      "dueLabel": "Due Fri Dec 11 — in class",
+      "note": "In class, write the Songbun definition on a notecard with your name, date, and period, then put it in the period folder.",
+      "status": "open"
+    },
+    {
+      "id": "think-roller-coaster-model-supplies",
+      "subject": "THINK",
+      "title": "Roller Coaster Model — supplies",
+      "kind": "school",
+      "dueLabel": "Bring supplies to class",
+      "note": "Bring poster board, paper towel or toilet paper tubes, pipe cleaners, masking tape, hot glue sticks, scissors, and markers.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-10T05:03:00-06:00"
+  "updated": "2026-12-10T15:02:00-06:00"
 }
