@@ -103,11 +103,12 @@
     {
       "id": "think-theme-park-project",
       "subject": "Study Skills",
-      "title": "Theme Park Project — Checkpoints 1 and 2",
+      "title": "Theme Park Project — Checkpoint 1-5 Packet",
       "kind": "paper",
-      "dueLabel": "Homework if not done in class",
-      "note": "Checkpoints 3 and 4 are new: a handwritten loan letter and a hand-drawn theme park map. Finish them in class if you can.",
-      "status": "open"
+      "dueLabel": "Due Mon Dec 14",
+      "note": "Finish the Checkpoint 1-5 packet. You turn it in in class and in Canvas.",
+      "status": "open",
+      "due": "2026-12-14"
     },
     {
       "id": "think-bridge-exam-makeup",
@@ -235,8 +236,8 @@
       "title": "M3T1L3 Assignment: Building a Wright Brothers' Flyer (page 343)",
       "kind": "paper",
       "due": "2026-12-04",
-      "dueLabel": "Due Fri Dec 4, 3:30pm",
-      "note": "Do page 343 in your math book — Practice and Stretch only — on process paper showing your work.",
+      "dueLabel": "Was due Fri Dec 4, 3:30pm — marked missing",
+      "note": "This one is marked missing now. Turn in your page 343 paper, or ask your teacher.",
       "status": "open"
     },
     {
@@ -427,7 +428,27 @@
       "dueLabel": "Test Mon Dec 14 in class",
       "note": "Test in class on Monday. Bring a calculator. Study in MATHia and pages 343 to 358 in your math book.",
       "status": "open"
+    },
+    {
+      "id": "ela-a-day-hw-dec15",
+      "subject": "ELA",
+      "title": "A Day ELAR Homework",
+      "kind": "laptop",
+      "due": "2026-12-15",
+      "dueLabel": "Due Tue Dec 15",
+      "note": "Do Unit 7B Lesson 3 in Amplify, plus the writing prompt comparing Della with a character from A Raisin in the Sun.",
+      "status": "open"
+    },
+    {
+      "id": "think-mr-elf-booklet",
+      "subject": "THINK",
+      "title": "Mr. Elf Booklet",
+      "kind": "paper",
+      "due": "2026-12-18",
+      "dueLabel": "Due Fri Dec 18",
+      "note": "Finish all 7 pages of the booklet. You turn it in in class and in Canvas.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-11T05:08:00-06:00"
+  "updated": "2026-12-11T15:01:00-06:00"
 }
