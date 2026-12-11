@@ -305,7 +305,7 @@
       "title": "M3T1L4 Assignment: Properties Schmoperties (page 353)",
       "kind": "paper",
       "due": "2026-12-10",
-      "dueLabel": "Due Thu Dec 10, 3:30pm",
+      "dueLabel": "Was due Thu Dec 10, 3:30pm — turn in your paper",
       "note": "Do page 353 in your math book on process paper showing your work.",
       "status": "open"
     },
@@ -316,7 +316,7 @@
       "kind": "laptop",
       "due": "2026-12-11",
       "dueLabel": "Due Fri Dec 11, 11:59pm",
-      "note": "Work on this inside MATHia. There are 9 parts. Tap the circle when you finish.",
+      "note": "Work on this inside MATHia. You finished 3 of 9 parts. Tap the circle when you finish all 9.",
       "status": "open"
     },
     {
@@ -417,7 +417,17 @@
       "dueLabel": "Bring supplies to class",
       "note": "Bring poster board, paper towel or toilet paper tubes, pipe cleaners, masking tape, hot glue sticks, scissors, and markers.",
       "status": "open"
+    },
+    {
+      "id": "math-m3t1-assessment",
+      "subject": "Math",
+      "title": "M3T1 Assessment",
+      "kind": "school",
+      "due": "2026-12-14",
+      "dueLabel": "Test Mon Dec 14 in class",
+      "note": "Test in class on Monday. Bring a calculator. Study in MATHia and pages 343 to 358 in your math book.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-10T15:02:00-06:00"
+  "updated": "2026-12-11T05:08:00-06:00"
 }
