@@ -166,8 +166,8 @@
       "title": "U6L4 Homework: Pitch",
       "kind": "laptop",
       "due": "2026-12-11",
-      "dueLabel": "Due Fri Dec 11, 11:59pm",
-      "note": "Film yourself pitching your business and answering the 10 questions, then upload the video in Canvas.",
+      "dueLabel": "Was due Fri Dec 11, 11:59pm — marked missing",
+      "note": "This one is marked missing. Film your pitch and upload the video in Canvas today.",
       "status": "open"
     },
     {
@@ -256,8 +256,8 @@
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
       "due": "2026-12-07",
-      "dueLabel": "Was due Mon Dec 7, 3:30pm — still open until Fri Dec 11, 3:30pm",
-      "note": "You can still turn this in until Friday 3:30pm. Upload your file in Canvas.",
+      "dueLabel": "Was due Mon Dec 7 — marked missing",
+      "note": "This one is marked missing and the turn-in window closed Friday. Ask your teacher if you can still turn it in.",
       "status": "open"
     },
     {
@@ -266,9 +266,9 @@
       "title": "Business Plan Quiz",
       "kind": "school",
       "due": "2026-12-08",
-      "dueLabel": "Due Tue Dec 8",
-      "note": "You take this quiz at school.",
-      "status": "open"
+      "dueLabel": "Done",
+      "note": "You took this quiz. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "ela-sentences-quiz",
@@ -316,8 +316,8 @@
       "title": "MATHia Mod 3 Unit 1: Operating with Rational Numbers",
       "kind": "laptop",
       "due": "2026-12-11",
-      "dueLabel": "Due Fri Dec 11, 11:59pm",
-      "note": "Work on this inside MATHia. You finished 3 of 9 parts. Tap the circle when you finish all 9.",
+      "dueLabel": "Was due Fri Dec 11, 11:59pm — still open",
+      "note": "Work on this inside MATHia. You finished 3 of 9 parts. It is still open — finish all 9.",
       "status": "open"
     },
     {
@@ -326,7 +326,7 @@
       "title": "Study Island: Operations with Rational Numbers",
       "kind": "laptop",
       "due": "2026-12-11",
-      "dueLabel": "Due Fri Dec 11",
+      "dueLabel": "Was due Fri Dec 11",
       "note": "Do this one in Study Island. Tap the circle when you finish.",
       "status": "open"
     },
@@ -356,7 +356,7 @@
       "title": "A Day ELAR HW + Extra Credit",
       "kind": "laptop",
       "due": "2026-12-11",
-      "dueLabel": "Due Fri Dec 11",
+      "dueLabel": "Was due Fri Dec 11",
       "note": "Read Solo Lesson 2 in Amplify (skip slide 2). The extra credit poem is recited in class on Friday.",
       "status": "open"
     },
@@ -386,8 +386,8 @@
       "title": "Digital Journal Slide Deck",
       "kind": "laptop",
       "due": "2026-12-11",
-      "dueLabel": "Due Fri Dec 11, 11:59pm",
-      "note": "Turn in your slide deck in Canvas — upload the file or paste the link.",
+      "dueLabel": "Was due Fri Dec 11, 11:59pm — marked missing",
+      "note": "This one is marked missing. Turn in your slide deck in Canvas today — upload the file or paste the link.",
       "status": "open"
     },
     {
@@ -396,8 +396,8 @@
       "title": "7-U10L3 Assessment",
       "kind": "school",
       "due": "2026-12-11",
-      "dueLabel": "Due Fri Dec 11",
-      "note": "This one is at school. Ask your teacher if you are not sure.",
+      "dueLabel": "Was due Fri Dec 11",
+      "note": "This one is at school. Ask your teacher if you still need to take it.",
       "status": "open"
     },
     {
@@ -406,7 +406,7 @@
       "title": "U6L7 Classignment: Songbun",
       "kind": "school",
       "due": "2026-12-11",
-      "dueLabel": "Due Fri Dec 11 — in class",
+      "dueLabel": "Was due Fri Dec 11 — in class",
       "note": "In class, write the Songbun definition on a notecard with your name, date, and period, then put it in the period folder.",
       "status": "open"
     },
@@ -448,7 +448,17 @@
       "dueLabel": "Due Fri Dec 18",
       "note": "Finish all 7 pages of the booklet. You turn it in in class and in Canvas.",
       "status": "open"
+    },
+    {
+      "id": "sci-shark-tank-thermal",
+      "subject": "Science",
+      "title": "Shark Tank — Thermal Technology",
+      "kind": "school",
+      "due": "2026-12-17",
+      "dueLabel": "Due Thu Dec 17",
+      "note": "Ask your teacher what you need to bring or turn in for Shark Tank.",
+      "status": "open"
     }
   ],
-  "updated": "2026-12-11T15:01:00-06:00"
+  "updated": "2026-12-12T05:08:00-06:00"
 }
