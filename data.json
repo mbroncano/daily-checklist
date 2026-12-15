@@ -255,9 +255,9 @@
       "subject": "Tech Apps",
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
-      "due": "2026-12-07",
-      "dueLabel": "Was due Mon Dec 7 — marked missing",
-      "note": "This one is marked missing and the turn-in window closed Friday. Ask your teacher if you can still turn it in.",
+      "due": "2026-12-16",
+      "dueLabel": "Due Wed Dec 16",
+      "note": "Turn this in in Canvas today. Tap the circle when you finish.",
       "status": "open"
     },
     {
@@ -425,9 +425,9 @@
       "title": "M3T1 Assessment",
       "kind": "school",
       "due": "2026-12-14",
-      "dueLabel": "Test was Mon Dec 14 in class",
-      "note": "Ask your teacher if this test is done or if you still need to take it.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this test. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "ela-a-day-hw-dec15",
@@ -495,9 +495,9 @@
       "title": "Fall Mid-Term",
       "kind": "school",
       "due": "2026-12-18",
-      "dueLabel": "Due Fri Dec 18",
-      "note": "Ask your teacher what to study or bring for the mid-term.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "sci-7-u11l1",
@@ -544,8 +544,8 @@
       "subject": "THINK",
       "title": "Checkpoint 6",
       "kind": "school",
-      "due": "2026-12-17",
-      "dueLabel": "Due Thu Dec 17",
+      "due": "2026-12-18",
+      "dueLabel": "Due Fri Dec 18",
       "note": "Ask your teacher what you need for Checkpoint 6.",
       "status": "open"
     },
@@ -560,5 +560,5 @@
       "status": "open"
     }
   ],
-  "updated": "2026-12-15T05:09:30-06:00"
+  "updated": "2026-12-15T15:09:05-06:00"
 }
