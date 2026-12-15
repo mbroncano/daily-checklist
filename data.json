@@ -105,7 +105,7 @@
       "subject": "Study Skills",
       "title": "Theme Park Project — Checkpoint 1-5 Packet",
       "kind": "paper",
-      "dueLabel": "Was due today Mon Dec 14 — marked missing",
+      "dueLabel": "Was due Mon Dec 14 — marked missing",
       "note": "Upload photos of your finished packet pages in Canvas, and turn the stapled packet in to Ms. Babin.",
       "status": "open",
       "due": "2026-12-14"
@@ -405,8 +405,8 @@
       "subject": "World Cultures",
       "title": "U6L7 Classignment: Songbun",
       "kind": "school",
-      "due": "2026-12-11",
-      "dueLabel": "Was due Fri Dec 11 — in class",
+      "due": "2026-12-14",
+      "dueLabel": "Was due Mon Dec 14 — in class",
       "note": "In class, write the Songbun definition on a notecard with your name, date, and period, then put it in the period folder.",
       "status": "open"
     },
@@ -425,8 +425,8 @@
       "title": "M3T1 Assessment",
       "kind": "school",
       "due": "2026-12-14",
-      "dueLabel": "Test today Mon Dec 14 in class",
-      "note": "Test in class on Monday. Bring a calculator. Study in MATHia and pages 343 to 358 in your math book.",
+      "dueLabel": "Test was Mon Dec 14 in class",
+      "note": "Ask your teacher if this test is done or if you still need to take it.",
       "status": "open"
     },
     {
@@ -435,7 +435,7 @@
       "title": "A Day ELAR Homework",
       "kind": "laptop",
       "due": "2026-12-15",
-      "dueLabel": "Due Tue Dec 15",
+      "dueLabel": "Due today Tue Dec 15",
       "note": "Do Unit 7B Lesson 3 in Amplify, plus the writing prompt comparing Della with a character from A Raisin in the Sun.",
       "status": "open"
     },
@@ -465,7 +465,7 @@
       "title": "Analysis (Act 1 Scene 1)",
       "kind": "school",
       "due": "2026-12-14",
-      "dueLabel": "Due today Mon Dec 14",
+      "dueLabel": "Was due Mon Dec 14",
       "note": "Ask your teacher where this one is done and turned in.",
       "status": "open"
     },
@@ -506,7 +506,7 @@
       "kind": "laptop",
       "due": "2026-12-15",
       "dueLabel": "Done Mon Dec 14",
-      "note": "You turned this in today in Canvas. Dad checked.",
+      "note": "Your teacher graded this one. Dad checked.",
       "status": "verified"
     },
     {
@@ -515,7 +515,7 @@
       "title": "Challenge Writing",
       "kind": "school",
       "due": "2026-12-14",
-      "dueLabel": "Due today Mon Dec 14",
+      "dueLabel": "Was due Mon Dec 14",
       "note": "Ask your teacher where this one is done and turned in.",
       "status": "open"
     },
@@ -560,5 +560,5 @@
       "status": "open"
     }
   ],
-  "updated": "2026-12-14T15:06:52-06:00"
+  "updated": "2026-12-15T05:09:30-06:00"
 }
