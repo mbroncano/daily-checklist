@@ -36,7 +36,7 @@
       "title": "Conduction and Convection",
       "kind": "laptop",
       "due": "2026-11-18",
-      "dueLabel": "Was due Wed Nov 18, 11:59pm \u2014 still not turned in",
+      "dueLabel": "Was due Wed Nov 18, 11:59pm — still not turned in",
       "note": "Do the partner activity with the PhET simulation, then turn in your own work in Canvas.",
       "status": "open"
     },
@@ -76,7 +76,7 @@
       "title": "M3T1L1 Assignment: All Mixed Up, page 321",
       "kind": "paper",
       "due": "2026-11-30",
-      "dueLabel": "Was due Mon Nov 30, 3:30pm \u2014 turn in your paper",
+      "dueLabel": "Was due Mon Nov 30, 3:30pm — turn in your paper",
       "note": "Turn in your page 321 work on notebook paper.",
       "status": "open"
     },
@@ -103,9 +103,9 @@
     {
       "id": "think-theme-park-project",
       "subject": "Study Skills",
-      "title": "Theme Park Project \u2014 Checkpoint 1-5 Packet",
+      "title": "Theme Park Project — Checkpoint 1-5 Packet",
       "kind": "paper",
-      "dueLabel": "Was due Mon Dec 14 \u2014 marked missing",
+      "dueLabel": "Was due Mon Dec 14 — marked missing",
       "note": "Upload photos of your finished packet pages in Canvas, and turn the stapled packet in to Ms. Babin.",
       "status": "open",
       "due": "2026-12-14"
@@ -136,7 +136,7 @@
       "title": "G7 Cycle 3 Assessment",
       "kind": "school",
       "due": "2026-12-04",
-      "dueLabel": "Was due Fri Dec 4, 11:59pm \u2014 marked missing",
+      "dueLabel": "Was due Fri Dec 4, 11:59pm — marked missing",
       "note": "This one is marked missing now. Ask your teacher when you take this test.",
       "status": "open"
     },
@@ -166,7 +166,7 @@
       "title": "U6L4 Homework: Pitch",
       "kind": "laptop",
       "due": "2026-12-11",
-      "dueLabel": "Was due Fri Dec 11, 11:59pm \u2014 marked missing",
+      "dueLabel": "Was due Fri Dec 11, 11:59pm — marked missing",
       "note": "This one is marked missing. Film your pitch and upload the video in Canvas today.",
       "status": "open"
     },
@@ -236,7 +236,7 @@
       "title": "M3T1L3 Assignment: Building a Wright Brothers' Flyer (page 343)",
       "kind": "paper",
       "due": "2026-12-04",
-      "dueLabel": "Was due Fri Dec 4, 3:30pm \u2014 marked missing",
+      "dueLabel": "Was due Fri Dec 4, 3:30pm — marked missing",
       "note": "This one is marked missing now. Turn in your page 343 paper, or ask your teacher.",
       "status": "open"
     },
@@ -256,8 +256,8 @@
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
       "due": "2026-12-16",
-      "dueLabel": "Due Wed Dec 16",
-      "note": "This one is marked missing. Ask your teacher if you can still turn it in.",
+      "dueLabel": "Due today Wed Dec 16",
+      "note": "This one is due today. Turn it in, or ask your teacher if you can still turn it in.",
       "status": "open"
     },
     {
@@ -286,7 +286,7 @@
       "title": "DOL U10L3",
       "kind": "school",
       "due": "2026-12-09",
-      "dueLabel": "Was due Wed Dec 9, 11:59pm \u2014 marked missing",
+      "dueLabel": "Was due Wed Dec 9, 11:59pm — marked missing",
       "note": "This one is marked missing now. Ask your teacher if you can still take it.",
       "status": "open"
     },
@@ -306,7 +306,7 @@
       "title": "M3T1L4 Assignment: Properties Schmoperties (page 353)",
       "kind": "paper",
       "due": "2026-12-10",
-      "dueLabel": "Was due Thu Dec 10, 3:30pm \u2014 turn in your paper",
+      "dueLabel": "Was due Thu Dec 10, 3:30pm — turn in your paper",
       "note": "Do page 353 in your math book on process paper showing your work.",
       "status": "open"
     },
@@ -316,8 +316,8 @@
       "title": "MATHia Mod 3 Unit 1: Operating with Rational Numbers",
       "kind": "laptop",
       "due": "2026-12-11",
-      "dueLabel": "Was due Fri Dec 11, 11:59pm \u2014 still open",
-      "note": "Work on this inside MATHia. You finished 3 of 9 parts. It is still open \u2014 finish all 9.",
+      "dueLabel": "Was due Fri Dec 11, 11:59pm — still open",
+      "note": "Work on this inside MATHia. You finished 3 of 9 parts. It is still open — finish all 9.",
       "status": "open"
     },
     {
@@ -386,8 +386,8 @@
       "title": "Digital Journal Slide Deck",
       "kind": "laptop",
       "due": "2026-12-16",
-      "dueLabel": "Due Wed Dec 16",
-      "note": "Turn in your slide deck in Canvas \u2014 upload the file or paste the link.",
+      "dueLabel": "Due today Wed Dec 16, 11:59pm",
+      "note": "Turn in your slide deck in Canvas — upload the file or paste the link.",
       "status": "open"
     },
     {
@@ -406,14 +406,14 @@
       "title": "U6L7 Classignment: Songbun",
       "kind": "school",
       "due": "2026-12-14",
-      "dueLabel": "Was due Mon Dec 14 \u2014 in class",
+      "dueLabel": "Was due Mon Dec 14 — in class",
       "note": "In class, write the Songbun definition on a notecard with your name, date, and period, then put it in the period folder.",
       "status": "open"
     },
     {
       "id": "think-roller-coaster-model-supplies",
       "subject": "THINK",
-      "title": "Roller Coaster Model \u2014 supplies",
+      "title": "Roller Coaster Model — supplies",
       "kind": "school",
       "dueLabel": "Bring supplies to class",
       "note": "Bring poster board, paper towel or toilet paper tubes, pipe cleaners, masking tape, hot glue sticks, scissors, and markers.",
@@ -435,7 +435,7 @@
       "title": "A Day ELAR Homework",
       "kind": "laptop",
       "due": "2026-12-15",
-      "dueLabel": "Due today Tue Dec 15",
+      "dueLabel": "Was due Tue Dec 15",
       "note": "Do Unit 7B Lesson 3 in Amplify, plus the writing prompt comparing Della with a character from A Raisin in the Sun.",
       "status": "open"
     },
@@ -452,7 +452,7 @@
     {
       "id": "sci-shark-tank-thermal",
       "subject": "Science",
-      "title": "Shark Tank \u2014 Thermal Technology",
+      "title": "Shark Tank — Thermal Technology",
       "kind": "laptop",
       "due": "2026-12-17",
       "dueLabel": "Due Thu Dec 17",
@@ -475,7 +475,7 @@
       "title": "Pronouns Quiz",
       "kind": "school",
       "due": "2026-12-16",
-      "dueLabel": "Due Wed Dec 16",
+      "dueLabel": "Due today Wed Dec 16",
       "note": "Quiz at school on Wednesday. Ask your teacher if you need to study anything.",
       "status": "open"
     },
@@ -485,7 +485,7 @@
       "title": "Study Island: Integers",
       "kind": "laptop",
       "due": "2026-12-11",
-      "dueLabel": "Was due Fri Dec 11 \u2014 still not turned in",
+      "dueLabel": "Was due Fri Dec 11 — still not turned in",
       "note": "Do this one in Study Island. Tap the circle when you finish.",
       "status": "open"
     },
@@ -525,7 +525,7 @@
       "title": "Kahoot Part 1",
       "kind": "school",
       "due": "2026-12-16",
-      "dueLabel": "Due Wed Dec 16",
+      "dueLabel": "Due today Wed Dec 16",
       "note": "Ask your teacher what you need for this one.",
       "status": "open"
     },
@@ -535,7 +535,7 @@
       "title": "Kahoot Part 2",
       "kind": "school",
       "due": "2026-12-16",
-      "dueLabel": "Due Wed Dec 16",
+      "dueLabel": "Due today Wed Dec 16",
       "note": "Ask your teacher what you need for this one.",
       "status": "open"
     },
@@ -553,12 +553,22 @@
       "id": "techapps-hour-of-ai-extra-credit",
       "subject": "Tech Apps",
       "title": "Hour of AI Extra Credit",
+      "kind": "laptop",
+      "due": "2026-12-18",
+      "dueLabel": "Due Fri Dec 18, 11:59pm",
+      "note": "Do an Hour of AI activity on code.org (ask Mr. Orlando for the section code), then upload your certificate PDF in Canvas.",
+      "status": "open"
+    },
+    {
+      "id": "sci-winter-midterm-review",
+      "subject": "Science",
+      "title": "6-7 Winter Midterm Review",
       "kind": "school",
       "due": "2026-12-18",
       "dueLabel": "Due Fri Dec 18",
-      "note": "Extra credit. Ask your teacher how to turn this one in.",
+      "note": "Use the review link in Canvas to study, and bring your science journal with your notes by Friday.",
       "status": "open"
     }
   ],
-  "updated": "2026-12-15T15:09:05-06:00"
+  "updated": "2026-12-16T05:08:36-06:00"
 }
