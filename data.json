@@ -465,18 +465,18 @@
       "title": "Analysis (Act 1 Scene 1)",
       "kind": "school",
       "due": "2026-12-14",
-      "dueLabel": "Was due Mon Dec 14",
-      "note": "Ask your teacher where this one is done and turned in.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "ela-pronouns-quiz",
       "subject": "ELA",
       "title": "Pronouns Quiz",
       "kind": "school",
-      "due": "2026-12-16",
-      "dueLabel": "Due today Wed Dec 16",
-      "note": "Quiz at school on Wednesday. Ask your teacher if you need to study anything.",
+      "due": "2026-12-17",
+      "dueLabel": "Due Thu Dec 17",
+      "note": "Quiz at school on Thursday. Ask your teacher if you need to study anything.",
       "status": "open"
     },
     {
@@ -515,9 +515,9 @@
       "title": "Challenge Writing",
       "kind": "school",
       "due": "2026-12-14",
-      "dueLabel": "Was due Mon Dec 14",
-      "note": "Ask your teacher where this one is done and turned in.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "think-kahoot-part-1",
@@ -525,9 +525,9 @@
       "title": "Kahoot Part 1",
       "kind": "school",
       "due": "2026-12-16",
-      "dueLabel": "Due today Wed Dec 16",
-      "note": "Ask your teacher what you need for this one.",
-      "status": "open"
+      "dueLabel": "Done today Wed Dec 16",
+      "note": "You did this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "think-kahoot-part-2",
@@ -535,9 +535,9 @@
       "title": "Kahoot Part 2",
       "kind": "school",
       "due": "2026-12-16",
-      "dueLabel": "Due today Wed Dec 16",
-      "note": "Ask your teacher what you need for this one.",
-      "status": "open"
+      "dueLabel": "Done today Wed Dec 16",
+      "note": "You did this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "think-checkpoint-6",
@@ -546,7 +546,7 @@
       "kind": "school",
       "due": "2026-12-18",
       "dueLabel": "Due Fri Dec 18",
-      "note": "Ask your teacher what you need for Checkpoint 6.",
+      "note": "Part 1 is done. Ask your teacher what you need for Part 2.",
       "status": "open"
     },
     {
@@ -568,7 +568,27 @@
       "dueLabel": "Due Fri Dec 18",
       "note": "Use the review link in Canvas to study, and bring your science journal with your notes by Friday.",
       "status": "open"
+    },
+    {
+      "id": "math-m3t2l1-no-substitute",
+      "subject": "Math",
+      "title": "M3T2L1: No Substitute for Hard Work (page 373)",
+      "kind": "paper",
+      "due": "2026-12-18",
+      "dueLabel": "Due Fri Dec 18, 3:30pm",
+      "note": "Do the Practice on page 373 on process paper and turn in your paper.",
+      "status": "open"
+    },
+    {
+      "id": "sci-6-midterm-exam",
+      "subject": "Science",
+      "title": "Science 6 Midterm Exam",
+      "kind": "school",
+      "due": "2026-12-18",
+      "dueLabel": "Done today Wed Dec 16",
+      "note": "You turned this in today. Dad checked.",
+      "status": "verified"
     }
   ],
-  "updated": "2026-12-16T05:08:36-06:00"
+  "updated": "2026-12-16T15:06:09-06:00"
 }
