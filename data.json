@@ -317,7 +317,7 @@
       "kind": "laptop",
       "due": "2026-12-11",
       "dueLabel": "Was due Fri Dec 11, 11:59pm — still open",
-      "note": "Work on this inside MATHia. You finished 3 of 9 parts. It is still open — finish all 9.",
+      "note": "Work on this inside MATHia. You finished 4 of 9 parts. It is still open — finish all 9.",
       "status": "open"
     },
     {
@@ -445,8 +445,8 @@
       "title": "Mr. Elf Booklet",
       "kind": "paper",
       "due": "2026-12-18",
-      "dueLabel": "Due tomorrow Fri Dec 18",
-      "note": "Finish all 7 pages of the booklet. You turn it in in class and in Canvas.",
+      "dueLabel": "Due tomorrow Fri Dec 18, 10:55am",
+      "note": "Finish all 7 pages. In class, upload photos of every page in Canvas, then staple it and turn in the paper booklet.",
       "status": "open"
     },
     {
@@ -475,9 +475,9 @@
       "title": "Pronouns Quiz",
       "kind": "school",
       "due": "2026-12-17",
-      "dueLabel": "Due today Thu Dec 17",
-      "note": "Quiz at school today. Ask your teacher if you need to study anything.",
-      "status": "open"
+      "dueLabel": "Done today Thu Dec 17",
+      "note": "You took this quiz at school today. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "study-island-integers",
@@ -590,5 +590,5 @@
       "status": "verified"
     }
   ],
-  "updated": "2026-12-17T05:05:53-06:00"
+  "updated": "2026-12-17T15:07:57-06:00"
 }
