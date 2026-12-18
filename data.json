@@ -106,7 +106,7 @@
       "title": "Theme Park Project — Checkpoint 1-5 Packet",
       "kind": "paper",
       "dueLabel": "Was due Mon Dec 14 — marked missing",
-      "note": "Upload photos of your finished packet pages in Canvas, and turn the stapled packet in to Ms. Babin today, Friday.",
+      "note": "The packet photos were not uploaded. Ask Ms. Babin if she can still take the packet.",
       "status": "open",
       "due": "2026-12-14"
     },
@@ -256,8 +256,8 @@
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
       "due": "2026-12-16",
-      "dueLabel": "Locks today Fri Dec 18, 3:30pm",
-      "note": "This one locks today at 3:30pm. Upload it in Canvas before then.",
+      "dueLabel": "Was due Wed Dec 16 — marked missing",
+      "note": "This one locked today at 3:30pm and is marked missing. Ask Mr. Orlando if you can still turn it in.",
       "status": "open"
     },
     {
@@ -445,8 +445,8 @@
       "title": "Mr. Elf Booklet",
       "kind": "paper",
       "due": "2026-12-18",
-      "dueLabel": "Due today Fri Dec 18, 10:55am",
-      "note": "Finish all 7 pages. In class, upload photos of every page in Canvas, then staple it and turn in the paper booklet.",
+      "dueLabel": "Was due today Fri Dec 18, 10:55am — marked missing",
+      "note": "The photos were not uploaded. Ask Ms. Babin if you can still turn in the booklet.",
       "status": "open"
     },
     {
@@ -545,9 +545,9 @@
       "title": "Checkpoint 6",
       "kind": "school",
       "due": "2026-12-18",
-      "dueLabel": "Due today Fri Dec 18",
-      "note": "Part 1 is done. Ask your teacher what you need for Part 2.",
-      "status": "open"
+      "dueLabel": "Done today Fri Dec 18",
+      "note": "You did both parts. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "techapps-hour-of-ai-extra-credit",
@@ -575,7 +575,7 @@
       "title": "M3T2L1: No Substitute for Hard Work (page 373)",
       "kind": "paper",
       "due": "2026-12-18",
-      "dueLabel": "Due today Fri Dec 18, 3:30pm",
+      "dueLabel": "Was due today Fri Dec 18, 3:30pm",
       "note": "Do the Practice on page 373 on process paper and turn in your paper.",
       "status": "open"
     },
@@ -588,7 +588,17 @@
       "dueLabel": "Done today Wed Dec 16",
       "note": "You turned this in today. Dad checked.",
       "status": "verified"
+    },
+    {
+      "id": "math-dol-m3t2l1",
+      "subject": "Math",
+      "title": "DOL M3T2L1",
+      "kind": "school",
+      "due": "2026-12-18",
+      "dueLabel": "Done today Fri Dec 18",
+      "note": "You took this quiz today. Dad checked.",
+      "status": "verified"
     }
   ],
-  "updated": "2026-12-18T05:13:00-06:00"
+  "updated": "2026-12-18T15:16:00-06:00"
 }
