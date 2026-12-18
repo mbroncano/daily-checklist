@@ -76,9 +76,9 @@
       "title": "M3T1L1 Assignment: All Mixed Up, page 321",
       "kind": "paper",
       "due": "2026-11-30",
-      "dueLabel": "Was due Mon Nov 30, 3:30pm — turn in your paper",
-      "note": "Turn in your page 321 work on notebook paper.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "math-m3t1l2-be-rational",
@@ -106,7 +106,7 @@
       "title": "Theme Park Project — Checkpoint 1-5 Packet",
       "kind": "paper",
       "dueLabel": "Was due Mon Dec 14 — marked missing",
-      "note": "Upload photos of your finished packet pages in Canvas, and turn the stapled packet in to Ms. Babin by Friday.",
+      "note": "Upload photos of your finished packet pages in Canvas, and turn the stapled packet in to Ms. Babin today, Friday.",
       "status": "open",
       "due": "2026-12-14"
     },
@@ -236,9 +236,9 @@
       "title": "M3T1L3 Assignment: Building a Wright Brothers' Flyer (page 343)",
       "kind": "paper",
       "due": "2026-12-04",
-      "dueLabel": "Was due Fri Dec 4, 3:30pm — marked missing",
-      "note": "This one is marked missing now. Turn in your page 343 paper, or ask your teacher.",
-      "status": "open"
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
+      "status": "verified"
     },
     {
       "id": "sci-u10l1-dol-u9-review",
@@ -256,8 +256,8 @@
       "title": "Unit 4: Business Proposal",
       "kind": "laptop",
       "due": "2026-12-16",
-      "dueLabel": "Was due Wed Dec 16 — still not turned in",
-      "note": "This one is still missing. Turn it in, or ask your teacher if you can still turn it in.",
+      "dueLabel": "Locks today Fri Dec 18, 3:30pm",
+      "note": "This one locks today at 3:30pm. Upload it in Canvas before then.",
       "status": "open"
     },
     {
@@ -445,7 +445,7 @@
       "title": "Mr. Elf Booklet",
       "kind": "paper",
       "due": "2026-12-18",
-      "dueLabel": "Due tomorrow Fri Dec 18, 10:55am",
+      "dueLabel": "Due today Fri Dec 18, 10:55am",
       "note": "Finish all 7 pages. In class, upload photos of every page in Canvas, then staple it and turn in the paper booklet.",
       "status": "open"
     },
@@ -545,7 +545,7 @@
       "title": "Checkpoint 6",
       "kind": "school",
       "due": "2026-12-18",
-      "dueLabel": "Due tomorrow Fri Dec 18",
+      "dueLabel": "Due today Fri Dec 18",
       "note": "Part 1 is done. Ask your teacher what you need for Part 2.",
       "status": "open"
     },
@@ -555,7 +555,7 @@
       "title": "Hour of AI Extra Credit",
       "kind": "laptop",
       "due": "2026-12-18",
-      "dueLabel": "Due tomorrow Fri Dec 18, 11:59pm",
+      "dueLabel": "Due today Fri Dec 18, 11:59pm",
       "note": "Do an Hour of AI activity on code.org (ask Mr. Orlando for the section code), then upload your certificate PDF in Canvas.",
       "status": "open"
     },
@@ -565,7 +565,7 @@
       "title": "6-7 Winter Midterm Review",
       "kind": "school",
       "due": "2026-12-18",
-      "dueLabel": "Due tomorrow Fri Dec 18",
+      "dueLabel": "Due today Fri Dec 18",
       "note": "Use the review link in Canvas to study, and bring your science journal with your notes by Friday.",
       "status": "open"
     },
@@ -575,7 +575,7 @@
       "title": "M3T2L1: No Substitute for Hard Work (page 373)",
       "kind": "paper",
       "due": "2026-12-18",
-      "dueLabel": "Due tomorrow Fri Dec 18, 3:30pm",
+      "dueLabel": "Due today Fri Dec 18, 3:30pm",
       "note": "Do the Practice on page 373 on process paper and turn in your paper.",
       "status": "open"
     },
@@ -590,5 +590,5 @@
       "status": "verified"
     }
   ],
-  "updated": "2026-12-17T15:07:57-06:00"
+  "updated": "2026-12-18T05:13:00-06:00"
 }
