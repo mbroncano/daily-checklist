@@ -167,7 +167,7 @@
       "kind": "laptop",
       "due": "2026-12-11",
       "dueLabel": "Was due Fri Dec 11, 11:59pm — marked missing",
-      "note": "This one is marked missing. Film your pitch and upload the video in Canvas today.",
+      "note": "This one is marked missing. Film your pitch and upload the video in Canvas.",
       "status": "open"
     },
     {
@@ -257,7 +257,7 @@
       "kind": "laptop",
       "due": "2026-12-16",
       "dueLabel": "Was due Wed Dec 16 — marked missing",
-      "note": "This one locked today at 3:30pm and is marked missing. Ask Mr. Orlando if you can still turn it in.",
+      "note": "This one is locked now and is marked missing. Ask Mr. Orlando if you can still turn it in.",
       "status": "open"
     },
     {
@@ -277,7 +277,7 @@
       "kind": "school",
       "due": "2026-12-07",
       "dueLabel": "Done Mon Dec 7",
-      "note": "You took this quiz today. Dad checked.",
+      "note": "You took this quiz. Dad checked.",
       "status": "verified"
     },
     {
@@ -297,7 +297,7 @@
       "kind": "school",
       "due": "2026-12-08",
       "dueLabel": "Done Tue Dec 8",
-      "note": "You took this quiz today. Dad checked.",
+      "note": "You took this quiz. Dad checked.",
       "status": "verified"
     },
     {
@@ -367,7 +367,7 @@
       "kind": "school",
       "due": "2026-12-09",
       "dueLabel": "Done Wed Dec 9",
-      "note": "You took this quiz today. Dad checked.",
+      "note": "You took this quiz. Dad checked.",
       "status": "verified"
     },
     {
@@ -445,7 +445,7 @@
       "title": "Mr. Elf Booklet",
       "kind": "paper",
       "due": "2026-12-18",
-      "dueLabel": "Was due today Fri Dec 18, 10:55am — marked missing",
+      "dueLabel": "Was due Fri Dec 18, 10:55am — marked missing",
       "note": "The photos were not uploaded. Ask Ms. Babin if you can still turn in the booklet.",
       "status": "open"
     },
@@ -475,8 +475,8 @@
       "title": "Pronouns Quiz",
       "kind": "school",
       "due": "2026-12-17",
-      "dueLabel": "Done today Thu Dec 17",
-      "note": "You took this quiz at school today. Dad checked.",
+      "dueLabel": "Done Thu Dec 17",
+      "note": "You took this quiz at school. Dad checked.",
       "status": "verified"
     },
     {
@@ -525,7 +525,7 @@
       "title": "Kahoot Part 1",
       "kind": "school",
       "due": "2026-12-16",
-      "dueLabel": "Done today Wed Dec 16",
+      "dueLabel": "Done Wed Dec 16",
       "note": "You did this one. Dad checked.",
       "status": "verified"
     },
@@ -535,7 +535,7 @@
       "title": "Kahoot Part 2",
       "kind": "school",
       "due": "2026-12-16",
-      "dueLabel": "Done today Wed Dec 16",
+      "dueLabel": "Done Wed Dec 16",
       "note": "You did this one. Dad checked.",
       "status": "verified"
     },
@@ -545,7 +545,7 @@
       "title": "Checkpoint 6",
       "kind": "school",
       "due": "2026-12-18",
-      "dueLabel": "Done today Fri Dec 18",
+      "dueLabel": "Done Fri Dec 18",
       "note": "You did both parts. Dad checked.",
       "status": "verified"
     },
@@ -585,8 +585,8 @@
       "title": "Science 6 Midterm Exam",
       "kind": "school",
       "due": "2026-12-18",
-      "dueLabel": "Done today Wed Dec 16",
-      "note": "You turned this in today. Dad checked.",
+      "dueLabel": "Done Wed Dec 16",
+      "note": "You turned this in. Dad checked.",
       "status": "verified"
     },
     {
@@ -595,10 +595,10 @@
       "title": "DOL M3T2L1",
       "kind": "school",
       "due": "2026-12-18",
-      "dueLabel": "Done today Fri Dec 18",
-      "note": "You took this quiz today. Dad checked.",
+      "dueLabel": "Done Fri Dec 18",
+      "note": "You took this quiz. Dad checked.",
       "status": "verified"
     }
   ],
-  "updated": "2026-12-19T05:06:00-06:00"
+  "updated": "2026-12-20T05:06:00-06:00"
 }
