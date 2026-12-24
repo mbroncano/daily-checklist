@@ -386,8 +386,8 @@
       "title": "Digital Journal Slide Deck",
       "kind": "laptop",
       "due": "2026-12-16",
-      "dueLabel": "Done Wed Dec 16",
-      "note": "You turned this in in Canvas. Dad checked.",
+      "dueLabel": "Graded",
+      "note": "Your teacher graded this one. Dad checked.",
       "status": "verified"
     },
     {
@@ -600,5 +600,5 @@
       "status": "verified"
     }
   ],
-  "updated": "2026-12-23T15:02:53-06:00"
+  "updated": "2026-12-24T05:06:40-06:00"
 }
